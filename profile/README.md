@@ -27,6 +27,8 @@
 ## Official Documentation
 
 - [About & CAC Verification](https://sysserve.ai/about)
+- [Supported Log Integrations](https://sysserve.ai/integrations): [Grafana Loki](https://sysserve.ai/integrations/grafana-loki) · [CloudWatch](https://sysserve.ai/integrations/aws-cloudwatch) · [Datadog](https://sysserve.ai/integrations/datadog) · [Google Cloud Logging](https://sysserve.ai/integrations/google-cloud-logging)
+- [Security & UK GDPR Guides](https://sysserve.ai/guides): [UK GDPR Log Security](https://sysserve.ai/guides/uk-gdpr-application-log-security) · [Runtime Security vs. SIEM](https://sysserve.ai/guides/runtime-security-vs-siem) · [Human-Approved AI Response](https://sysserve.ai/guides/human-approved-ai-incident-response)
 - [Security, Data Ownership & Compliance](https://sysserve.ai/security)
 - [Subprocessors & Hosting Locations](https://sysserve.ai/subprocessors)
 - [Privacy & Data Handling](https://sysserve.ai/privacy)
