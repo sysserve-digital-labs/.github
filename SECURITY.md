@@ -5,7 +5,7 @@
 ## Scope
 
 - Public web properties: `sysserve.ai` and `app.sysserve.ai`
-- Core services and binaries: `cmd/security-agent`, `cmd/onboarding`, `cmd/mcp`, and private connector runtimes
+- Core security worker, onboarding portal, MCP server, and private connector runtimes
 - Official documentation and public repositories under `sysserve-digital-labs`
 
 Third-party services operated by customers in their own cloud accounts (log backends, databases, AI providers, chat platforms, and identity providers) are outside SysServe AI's direct operational scope and should also be reported to the relevant provider or customer administrator.
