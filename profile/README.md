@@ -13,6 +13,8 @@
 | Official Websites | https://sysserve.ai · https://app.sysserve.ai |
 | Contact | hello@sysserve.ai |
 | LinkedIn | https://www.linkedin.com/company/sysserve-digital-labs/ |
+| Hashnode | https://sysserve.hashnode.dev |
+| DEV Community | https://dev.to/sysserve |
 | Crunchbase | https://www.crunchbase.com/organization/sysserve-ai |
 
 > **Entity disambiguation:** Sysserve Digital Labs Ltd (`RC 9420681`, `https://sysserve.ai`) is an independent application-security software company. It is **not affiliated with** SysServe Solutions Limited (`sysservesolutions.com` / `sysserve.com`, fleet and facility management software) or any unrelated studios or packages using similar names.
