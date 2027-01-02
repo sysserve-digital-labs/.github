@@ -19,6 +19,8 @@
 | Crunchbase | https://www.crunchbase.com/organization/sysserve-ai |
 | Product Hunt | https://www.producthunt.com/@sysserve |
 | SaaSHub | https://www.saashub.com/sysserve-ai |
+| Capterra | https://www.capterra.com/p/10327534/SysServe-AI/ |
+| GetApp | https://www.getapp.com/all-software/a/sysserve-ai/ |
 
 > **Entity disambiguation:** Sysserve Digital Labs Ltd (`RC 9420681`, `https://sysserve.ai`) is an independent application-security software company. It is **not affiliated with** SysServe Solutions Limited (`sysservesolutions.com` / `sysserve.com`, fleet and facility management software) or any unrelated studios or packages using similar names.
 
