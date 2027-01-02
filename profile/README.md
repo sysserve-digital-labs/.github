@@ -18,6 +18,7 @@
 | Substack | https://sysserve.substack.com |
 | Crunchbase | https://www.crunchbase.com/organization/sysserve-ai |
 | Product Hunt | https://www.producthunt.com/@sysserve |
+| SaaSHub | https://www.saashub.com/sysserve-ai |
 
 > **Entity disambiguation:** Sysserve Digital Labs Ltd (`RC 9420681`, `https://sysserve.ai`) is an independent application-security software company. It is **not affiliated with** SysServe Solutions Limited (`sysservesolutions.com` / `sysserve.com`, fleet and facility management software) or any unrelated studios or packages using similar names.
 
